@@ -1,0 +1,24 @@
+Entidad: Usuario
+
+Campos principales:
+- id
+- nombre
+- correo
+- fecha_registro
+
+Propósito:
+Guardar la información básica de las personas que se registran en la plataforma 
+para que puedan participar.
+
+Entidad: Propuesta
+
+Campos principales:
+- id
+- titulo
+- descripcion
+- categoria
+- fecha_creacion
+
+Propósito:
+Almacenar las propuestas o ideas que publican los usuarios para que la comunidad 
+pueda conocerlas y apoyarlas.

@@ -1,0 +1,6 @@
+El login es la forma en que un usuario entra a una aplicación usando sus datos de acceso. 
+Esto permite que cada persona tenga acceso solo a las funciones que le corresponden. 
+Algunas partes de la plataforma deben estar protegidas para evitar cambios o accesos 
+no autorizados. También es importante no compartir información privada como contraseñas, 
+documentos de identidad, correos personales, claves de API o cualquier otro dato sensible de 
+los usuarios.
